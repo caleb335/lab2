@@ -1,0 +1,110 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #2a6ebb;
+    color: #222;
+    margin: 0;
+    padding: 0;
+}
+
+/* Общий контейнер: две карточки в ряд */
+.content {
+    display: flex;
+    margin: 30px;
+}
+
+/* Левая карточка: информация */
+.content-left {
+    width: 65%;
+    background: #ffffff;
+    margin: 10px;
+    padding: 20px 30px;
+    border-radius: 15px;
+}
+
+/* Правая карточка: фотография */
+.content-right {
+    width: 35%;
+    background: #ffffff;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    align-self: flex-start;
+}
+
+/* Размер изображения */
+.photo {
+    width: 100%;
+    max-width: 320px;
+    border-radius: 10px;
+    border: 3px solid #1f4b82;
+}
+
+h1 {
+    font-size: 30px;
+    color: #1f4b82;
+    margin: 15px 0;
+}
+
+h2 {
+    font-size: 22px;
+    color: #2a6ebb;
+    margin: 20px 0 10px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 10px 0;
+}
+
+ul, ol {
+    font-size: 18px;
+    padding-left: 30px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+a {
+    color: #d9480f;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+blockquote {
+    border-left: 4px solid #2a6ebb;
+    padding-left: 10px;
+    margin: 15px 0;
+    color: #555;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #1f4b82;
+    padding: 8px 14px;
+}
+
+th {
+    background: #dbe7f5;
+}
+
+/* Для маленьких экранов (телефон): карточки друг под другом */
+@media (max-width: 700px) {
+    .content {
+        flex-direction: column;
+        margin: 10px;
+    }
+    .content-left,
+    .content-right {
+        width: auto;
+    }
+}
